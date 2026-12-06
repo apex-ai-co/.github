@@ -7,8 +7,9 @@ We build tools for teams to work with AI agents and run client operations.
 | Product | What it does |
 | --- | --- |
 | **Ramway** | A workspace for agent conversations and client work. |
-| [**Miosbot**](https://miosbot.com/) | Helps teams manage client records, recurring work, and follow-up in Mios World. |
 | **RamBox** | Provides isolated cloud workspaces for tasks launched from Ramway. |
+| [**Miosbot**](https://miosbot.com/) | Helps teams run recurring client work and follow up on tasks. |
+| **Mios World** | The CRM for client records, activity, and follow-up used by Miosbot. |
 | [**Autoscope**](https://auto-scope.co/) | Helps dealerships work with vehicle inventory, pricing, and local market data. |
 | **Writewell** | A writing assistant for Mac and a proofreading keyboard for iPhone and iPad. |
 
