@@ -2,17 +2,15 @@
 
 # Apex AI Company
 
-We build tools for teams to work with AI agents and run client operations.
+Apex AI Company builds AI products for client operations, repeatable workflows, dealerships, and writing.
 
 | Product | What it does |
 | --- | --- |
-| **Ramway** | A workspace for agent conversations and client work. |
-| **RamBox** | Provides isolated cloud workspaces for tasks launched from Ramway. |
-| [**Miosbot**](https://miosbot.com/) | Helps teams run recurring client work and follow up on tasks. |
-| **Mios World** | The CRM for client records, activity, and follow-up used by Miosbot. |
-| [**Autoscope**](https://auto-scope.co/) | Helps dealerships work with vehicle inventory, pricing, and local market data. |
-| **Writewell** | A writing assistant for Mac and a proofreading keyboard for iPhone and iPad. |
+| [**Miosbot & Mios World**](https://miosbot.com/) | Work with an assistant, manage client activity in the CRM, and run recurring work. |
+| [**Ramway**](https://ramway.ai/) | Build workflows and coordinate agents across tools. Use [RamBox](https://ramway.ai/#rambox) for selected isolated runs. |
+| [**AutoScope**](https://auto-scope.co/) | Monitor inventory, competitors, and advertising from a dealership workspace. |
+| [**Writewell**](https://apps.apex-intel.co/#apex-product-heading) | Draft and revise email, updates, and longer writing. |
 
 [![Miosbot desktop workspace preview](https://raw.githubusercontent.com/apex-ai-co/.github/main/assets/miosbot-workspace.jpg)](https://miosbot.com/product-tour/)
 
-[See the Miosbot walkthrough](https://miosbot.com/product-tour/) · [Visit Apex AI Company](https://byapexai.com/)
+[See the Miosbot walkthrough](https://miosbot.com/product-tour/) · [Visit Apex AI Company](https://apex-intel.co/) · [Open the Apex app hub](https://apps.apex-intel.co/)
